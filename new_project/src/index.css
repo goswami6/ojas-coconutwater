@@ -1,0 +1,82 @@
+
+@import "tailwindcss";
+
+@keyframes scroll-slow {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-scroll-slow {
+  animation: scroll-slow 18s linear infinite;
+}
+
+
+
+/* globals.css or component CSS */
+.testimonial-swiper {
+  padding-bottom: 4.5rem; /* create space inside container */
+  position: relative;
+}
+
+/* move pagination lower (important because Swiper sets inline styles) */
+.testimonial-swiper .swiper-pagination {
+  bottom: 0.25rem !important; /* increase/decrease value as needed */
+}
+
+/* optional: style bullets to match your theme */
+.testimonial-swiper .swiper-pagination-bullet {
+  background: #d1e8d1;           /* light green inactive */
+  width: 10px;
+  height: 10px;
+  opacity: 0.9;
+  margin: 0 70px;
+}
+
+.testimonial-swiper .swiper-pagination-bullet-active {
+  background: #2F6C2F;           /* theme green active */
+  width: 12px;
+  height: 12px;
+  opacity: 1;
+}
+.input-premium {
+  @apply w-full border border-green-200 bg-white/60 rounded-xl p-3 
+         shadow-inner focus:outline-none focus:ring-2 focus:ring-green-500;
+}
+
+.glass-card {
+  @apply p-6 bg-white/60 backdrop-blur-xl rounded-2xl shadow-lg border border-green-100;
+}
+
+.section-heading {
+  @apply text-xl font-semibold text-[#1C5D32] mb-3;
+}
+
+.upload-btn {
+  @apply cursor-pointer bg-green-700 text-white px-4 py-2 rounded-xl 
+         flex items-center gap-2 shadow hover:bg-green-800 transition;
+}
+
+.delete-icon {
+  @apply text-red-600 hover:text-red-800 transition;
+}
+
+.preview-img-small {
+  @apply w-24 h-24 object-cover rounded-xl shadow;
+}
+
+.preview-row {
+  @apply bg-white/70 p-3 rounded-xl shadow border;
+}
+
+.preview-label {
+  @apply font-semibold text-[#1C5D32] w-40;
+}
+
+.button-green {
+  @apply bg-green-700 text-white px-6 py-2 rounded-xl shadow hover:bg-green-800 transition;
+}
+
+.button-green-lg {
+  @apply bg-green-700 text-white px-10 py-4 rounded-xl shadow-xl 
+         hover:bg-green-800 hover:scale-105 transition-all;
+}
